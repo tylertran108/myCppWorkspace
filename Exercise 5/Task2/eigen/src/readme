@@ -1,0 +1,2 @@
+& 'G:\msys2\ucrt64\bin\g++.exe' -std=c++17 -I 'G:\msys2\ucrt64\include\eigen3' .\mymatvec.cpp -o .\mymatvec.exe
+.\mymatvec.exe

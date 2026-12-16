@@ -1,0 +1,3 @@
+D:/MRBE_TUM/Courses/WS26_AdvancedProg/Exercise/Exercise 5/advprog-tutorial-resource-management-skeleton-casetrack/skeleton/build/CMakeFiles/caseTrack.dir
+D:/MRBE_TUM/Courses/WS26_AdvancedProg/Exercise/Exercise 5/advprog-tutorial-resource-management-skeleton-casetrack/skeleton/build/CMakeFiles/edit_cache.dir
+D:/MRBE_TUM/Courses/WS26_AdvancedProg/Exercise/Exercise 5/advprog-tutorial-resource-management-skeleton-casetrack/skeleton/build/CMakeFiles/rebuild_cache.dir

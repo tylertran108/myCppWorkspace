@@ -1,0 +1,9 @@
+# ninja log v7
+41	670	8191097345315227	CMakeFiles/onlinemut.dir/Course.cpp.obj	fdbb3d34aea4791
+62	689	8191097345517878	CMakeFiles/onlinemut.dir/Practical.cpp.obj	40f8f60e179caf0d
+55	735	8191097345451661	CMakeFiles/onlinemut.dir/Lecture.cpp.obj	7d6f4e906283cac9
+35	787	8191097345254806	CMakeFiles/onlinemut.dir/StudentCard.cpp.obj	d89b7a4391c04d21
+29	858	8191097345194729	CMakeFiles/onlinemut.dir/Student.cpp.obj	47d0ff5e627d8638
+22	917	8191097345124240	CMakeFiles/onlinemut.dir/main.cpp.obj	eaa64ecfa9813419
+16	673	8191097965586434	CMakeFiles/onlinemut.dir/Curriculum.cpp.obj	9c59c8b2ff937633
+673	919	8191097972101544	onlinemut.exe	15d1da3035a067c3
